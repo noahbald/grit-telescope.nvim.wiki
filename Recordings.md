@@ -1,0 +1,1 @@
+![recording-1](https://github.com/noahbald/grit-telescope.nvim/assets/36181524/97c055b9-6d5e-4ecf-a05d-4e11dfbd0a08)
